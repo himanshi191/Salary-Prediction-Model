@@ -1,0 +1,1201 @@
+ ,EducationLevel,JobRole,Location,Salary
+20,Bachelor,Data Analyst,Mumbai,1632098
+7,Bachelor,Data Analyst,Hyderabad,781395
+18,Master,Data Analyst,Delhi,1542280
+6,Bachelor,Manager,Hyderabad,863478
+17,Bachelor,Manager,Pune,1498893
+14,PhD,ML Engineer,Delhi,1889458
+5,PhD,Business Analyst,Mumbai,1236421
+4,Bachelor,ML Engineer,Delhi,802156
+12,Bachelor,ML Engineer,Mumbai,1499131
+8,Bachelor,Business Analyst,Hyderabad,946361
+12,Bachelor,Manager,Mumbai,1352397
+19,Master,Manager,Bangalore,2032349
+2,Bachelor,Data Scientist,Mumbai,730458
+7,Bachelor,Business Analyst,Mumbai,979429
+20,Master,Data Scientist,Mumbai,2046566
+6,PhD,ML Engineer,Delhi,1389840
+20,Bachelor,Manager,Bangalore,1821417
+14,Master,ML Engineer,Hyderabad,1718785
+10,Bachelor,Data Scientist,Delhi,1091347
+12,Master,Data Analyst,Bangalore,1444341
+10,Bachelor,Business Analyst,Pune,1084259
+14,Bachelor,ML Engineer,Bangalore,1622325
+17,PhD,ML Engineer,Hyderabad,2126155
+18,Master,ML Engineer,Bangalore,2048131
+16,Master,Data Analyst,Delhi,1424371
+4,PhD,Data Scientist,Pune,1218172
+2,Master,Business Analyst,Hyderabad,831348
+16,Master,Manager,Delhi,1649166
+3,PhD,Manager,Mumbai,1214012
+10,Bachelor,ML Engineer,Pune,1220730
+14,Bachelor,ML Engineer,Hyderabad,1589871
+5,PhD,Data Analyst,Mumbai,1183748
+16,PhD,Data Scientist,Bangalore,2059009
+5,PhD,Manager,Delhi,1178504
+10,Master,Data Analyst,Delhi,1097576
+9,Bachelor,Data Analyst,Bangalore,1064364
+2,Bachelor,Business Analyst,Delhi,569693
+17,Bachelor,Data Scientist,Pune,1592063
+5,Master,Manager,Hyderabad,1055461
+6,PhD,Data Scientist,Mumbai,1412296
+20,Master,Business Analyst,Hyderabad,1909177
+3,Bachelor,Data Scientist,Delhi,674313
+0,PhD,Manager,Bangalore,1077128
+7,Bachelor,Data Analyst,Delhi,700007
+2,Bachelor,ML Engineer,Delhi,737391
+7,Master,Business Analyst,Bangalore,1240678
+4,PhD,Manager,Hyderabad,1201953
+7,Master,Business Analyst,Bangalore,1182363
+3,PhD,Business Analyst,Mumbai,1135519
+13,Master,Data Analyst,Delhi,1237944
+12,PhD,ML Engineer,Delhi,1702591
+6,Bachelor,Manager,Pune,828373
+13,Bachelor,ML Engineer,Pune,1412742
+2,Master,Manager,Delhi,726630
+20,PhD,Data Analyst,Delhi,1948771
+7,Bachelor,Business Analyst,Pune,883092
+6,Master,Data Analyst,Bangalore,1059672
+0,Master,ML Engineer,Pune,837388
+13,PhD,Manager,Pune,1650289
+6,Master,Data Scientist,Delhi,1085914
+17,Bachelor,ML Engineer,Delhi,1576572
+18,Master,Manager,Hyderabad,1800635
+1,PhD,Data Analyst,Bangalore,918981
+19,Bachelor,Data Scientist,Pune,1655713
+18,Bachelor,Manager,Hyderabad,1585209
+19,Bachelor,Business Analyst,Hyderabad,1664085
+16,Master,ML Engineer,Bangalore,1997782
+10,Bachelor,ML Engineer,Pune,1217154
+20,Master,Business Analyst,Mumbai,1998548
+2,Bachelor,Business Analyst,Hyderabad,643792
+3,Bachelor,Manager,Bangalore,846307
+8,Bachelor,ML Engineer,Delhi,1062018
+11,Master,Data Scientist,Pune,1431200
+9,PhD,Manager,Delhi,1427538
+17,Master,Data Analyst,Bangalore,1704664
+3,Bachelor,Manager,Bangalore,815697
+9,PhD,Data Scientist,Mumbai,1566685
+20,Master,Manager,Pune,1882914
+1,Bachelor,Business Analyst,Mumbai,565778
+0,Master,Data Scientist,Mumbai,821178
+14,PhD,Business Analyst,Hyderabad,1691267
+3,Bachelor,Data Scientist,Hyderabad,734722
+11,PhD,Manager,Bangalore,1716333
+4,Bachelor,ML Engineer,Mumbai,945229
+11,Bachelor,Data Scientist,Delhi,1156357
+17,Master,Manager,Bangalore,1851029
+5,Bachelor,Business Analyst,Delhi,673509
+10,Master,Data Scientist,Mumbai,1420866
+3,Master,Data Analyst,Pune,709154
+6,Master,ML Engineer,Mumbai,1289831
+7,Bachelor,Data Scientist,Pune,963025
+8,Bachelor,ML Engineer,Mumbai,1264080
+16,Master,Manager,Mumbai,1713617
+3,Master,Data Scientist,Hyderabad,964795
+1,Bachelor,Manager,Pune,555309
+10,Master,Manager,Hyderabad,1315157
+12,PhD,Data Scientist,Mumbai,1725817
+13,Bachelor,Manager,Hyderabad,1370027
+6,Master,Business Analyst,Delhi,997062
+10,PhD,ML Engineer,Delhi,1644339
+9,PhD,ML Engineer,Pune,1582753
+12,PhD,ML Engineer,Hyderabad,1786683
+6,Master,Business Analyst,Bangalore,1190676
+18,Master,Business Analyst,Hyderabad,1730053
+9,Master,Data Scientist,Pune,1316019
+19,PhD,ML Engineer,Pune,2197905
+14,PhD,Data Scientist,Hyderabad,1852021
+5,PhD,Data Analyst,Mumbai,1167561
+20,PhD,ML Engineer,Delhi,2248453
+7,PhD,ML Engineer,Bangalore,1596100
+4,Bachelor,Data Analyst,Bangalore,752277
+19,Bachelor,Business Analyst,Pune,1622544
+18,Bachelor,Business Analyst,Pune,1532383
+7,Bachelor,Data Analyst,Delhi,725724
+7,Bachelor,Manager,Pune,876582
+17,Bachelor,Data Analyst,Pune,1337477
+14,PhD,Manager,Hyderabad,1818047
+10,Master,Manager,Hyderabad,1355933
+17,Master,Data Scientist,Pune,1778991
+8,Bachelor,ML Engineer,Hyderabad,1193517
+20,Bachelor,ML Engineer,Pune,1810155
+9,Bachelor,ML Engineer,Mumbai,1281904
+17,Bachelor,Data Scientist,Bangalore,1700311
+12,PhD,Data Scientist,Bangalore,1778418
+13,Master,ML Engineer,Hyderabad,1691069
+13,Bachelor,Data Scientist,Pune,1331049
+18,PhD,Data Analyst,Hyderabad,1879857
+15,Bachelor,ML Engineer,Mumbai,1698759
+12,Master,Manager,Hyderabad,1499069
+7,Master,Data Scientist,Mumbai,1277125
+15,Bachelor,Business Analyst,Mumbai,1487670
+12,PhD,Data Scientist,Pune,1636728
+19,PhD,Data Analyst,Pune,1917580
+18,PhD,Data Analyst,Delhi,1814246
+13,Bachelor,Business Analyst,Bangalore,1336590
+8,Master,ML Engineer,Bangalore,1489598
+10,Master,Business Analyst,Mumbai,1398567
+13,Master,Data Analyst,Pune,1282540
+17,Bachelor,ML Engineer,Bangalore,1855215
+2,PhD,Data Analyst,Delhi,802411
+6,Bachelor,Manager,Bangalore,991266
+4,Master,Data Analyst,Hyderabad,818569
+14,PhD,ML Engineer,Mumbai,1961992
+19,PhD,Data Analyst,Bangalore,2030768
+3,PhD,Data Analyst,Mumbai,1055470
+12,Master,Data Scientist,Delhi,1447607
+20,Bachelor,Data Analyst,Mumbai,1689687
+19,Bachelor,Manager,Delhi,1585508
+17,Master,ML Engineer,Delhi,1836317
+20,Master,Data Analyst,Pune,1764251
+3,Master,ML Engineer,Pune,1072708
+4,Master,Data Scientist,Hyderabad,1075256
+8,PhD,Manager,Pune,1390931
+13,PhD,Manager,Mumbai,1772245
+7,Bachelor,ML Engineer,Pune,1051963
+14,PhD,Manager,Pune,1734092
+0,Master,ML Engineer,Bangalore,1013904
+6,Master,ML Engineer,Mumbai,1296655
+19,PhD,ML Engineer,Hyderabad,2191330
+16,Bachelor,Data Analyst,Bangalore,1504381
+13,Master,Manager,Bangalore,1670519
+15,PhD,Business Analyst,Pune,1702260
+2,Master,Data Scientist,Pune,910673
+7,Master,Manager,Mumbai,1232031
+17,PhD,ML Engineer,Pune,2117771
+17,Master,ML Engineer,Pune,1855509
+9,Master,Data Scientist,Delhi,1284540
+6,Master,Data Analyst,Hyderabad,1009901
+5,Bachelor,Data Scientist,Pune,836241
+18,PhD,Manager,Mumbai,2043176
+6,Master,Data Scientist,Mumbai,1183519
+9,Bachelor,Manager,Bangalore,1175954
+1,Bachelor,Manager,Mumbai,701411
+4,PhD,Business Analyst,Delhi,991607
+18,Master,Business Analyst,Pune,1737733
+10,Bachelor,Data Analyst,Mumbai,1062616
+3,Bachelor,Business Analyst,Pune,589710
+18,PhD,Data Analyst,Bangalore,1949555
+18,Master,Data Analyst,Bangalore,1745525
+17,Master,Manager,Hyderabad,1801057
+7,PhD,Business Analyst,Pune,1278028
+9,PhD,Business Analyst,Mumbai,1514531
+19,Bachelor,Manager,Delhi,1639973
+6,PhD,Data Scientist,Mumbai,1446563
+2,Bachelor,Data Scientist,Bangalore,842350
+2,Bachelor,Data Analyst,Pune,479048
+19,Master,ML Engineer,Delhi,1920340
+9,PhD,ML Engineer,Pune,1549329
+7,Master,Manager,Bangalore,1275723
+3,PhD,Data Scientist,Bangalore,1264816
+4,Bachelor,Data Analyst,Bangalore,730319
+19,PhD,Manager,Mumbai,2147560
+3,Master,ML Engineer,Pune,1015683
+16,PhD,Business Analyst,Pune,1770543
+19,Bachelor,Business Analyst,Mumbai,1719129
+8,Bachelor,Data Analyst,Bangalore,1018381
+18,PhD,Data Analyst,Mumbai,1955529
+1,Bachelor,Business Analyst,Hyderabad,595394
+14,Master,Data Scientist,Hyderabad,1647132
+20,Master,Data Analyst,Pune,1745607
+13,Master,ML Engineer,Delhi,1551079
+10,Master,Business Analyst,Mumbai,1386846
+12,PhD,Data Analyst,Pune,1431542
+10,Master,ML Engineer,Delhi,1402976
+16,Bachelor,Manager,Pune,1464165
+1,Bachelor,Manager,Mumbai,691609
+15,PhD,Business Analyst,Delhi,1676680
+8,PhD,Data Scientist,Mumbai,1537424
+15,Bachelor,Data Analyst,Hyderabad,1281365
+5,Master,Manager,Delhi,972384
+13,Bachelor,Data Scientist,Delhi,1290482
+3,PhD,Data Scientist,Pune,1173926
+9,PhD,ML Engineer,Pune,1603242
+15,Bachelor,Business Analyst,Hyderabad,1368958
+12,Bachelor,Manager,Hyderabad,1317818
+4,Bachelor,ML Engineer,Pune,884548
+16,Master,Data Analyst,Mumbai,1655164
+9,PhD,Manager,Pune,1409476
+14,PhD,Business Analyst,Mumbai,1783573
+17,PhD,Business Analyst,Pune,1862176
+6,PhD,Data Scientist,Hyderabad,1360196
+7,Master,Data Analyst,Mumbai,1117609
+15,PhD,Business Analyst,Pune,1786991
+20,Bachelor,Business Analyst,Delhi,1566547
+16,PhD,ML Engineer,Delhi,1967711
+3,PhD,Business Analyst,Delhi,1024692
+4,Master,Data Scientist,Delhi,951537
+8,Master,Manager,Pune,1215175
+2,Master,Manager,Pune,811505
+20,PhD,Business Analyst,Hyderabad,2054705
+19,Bachelor,Data Scientist,Mumbai,1769817
+2,Master,Data Analyst,Delhi,628153
+5,PhD,ML Engineer,Delhi,1256028
+10,Bachelor,ML Engineer,Mumbai,1349131
+13,Bachelor,Data Scientist,Hyderabad,1384008
+18,PhD,Data Scientist,Bangalore,2152946
+2,PhD,Business Analyst,Hyderabad,1059539
+7,Master,Manager,Bangalore,1250433
+14,PhD,ML Engineer,Pune,1873466
+0,Master,ML Engineer,Hyderabad,870706
+2,Master,ML Engineer,Hyderabad,1009210
+20,Master,ML Engineer,Pune,2039599
+6,Master,Business Analyst,Delhi,941091
+12,PhD,ML Engineer,Hyderabad,1808780
+9,Bachelor,Business Analyst,Mumbai,1041061
+18,PhD,Data Analyst,Hyderabad,1927671
+15,Master,Data Scientist,Hyderabad,1696179
+7,PhD,Data Scientist,Hyderabad,1402850
+4,PhD,Data Analyst,Delhi,930492
+14,Bachelor,Manager,Mumbai,1485991
+4,Bachelor,ML Engineer,Mumbai,1037973
+13,Bachelor,Data Scientist,Bangalore,1500701
+11,PhD,Manager,Mumbai,1631567
+8,Master,ML Engineer,Mumbai,1395095
+14,Bachelor,Data Scientist,Bangalore,1578647
+12,PhD,ML Engineer,Delhi,1721717
+0,Master,Manager,Delhi,659609
+11,PhD,ML Engineer,Hyderabad,1759941
+20,Master,Data Analyst,Bangalore,1911797
+0,PhD,Manager,Mumbai,1029964
+7,PhD,Data Analyst,Pune,1211891
+9,PhD,Business Analyst,Delhi,1308320
+1,Bachelor,ML Engineer,Pune,675220
+3,Bachelor,Manager,Bangalore,830940
+14,Master,Manager,Pune,1566983
+4,Master,Data Analyst,Pune,820694
+13,Master,Data Analyst,Mumbai,1408477
+14,Master,Data Scientist,Mumbai,1653022
+11,PhD,ML Engineer,Delhi,1662184
+8,Bachelor,Data Analyst,Pune,792015
+6,PhD,Manager,Delhi,1166629
+10,Bachelor,Data Scientist,Hyderabad,1176896
+2,PhD,Data Scientist,Hyderabad,1098305
+7,Master,Data Scientist,Hyderabad,1170371
+8,Bachelor,Data Scientist,Hyderabad,1062853
+5,Bachelor,Data Analyst,Bangalore,751947
+11,Bachelor,Manager,Mumbai,1212068
+5,Master,Data Analyst,Bangalore,1047218
+13,PhD,Data Analyst,Delhi,1492422
+14,Master,Manager,Hyderabad,1554293
+14,PhD,Data Scientist,Hyderabad,1795683
+16,Master,Business Analyst,Delhi,1517972
+15,Master,Business Analyst,Delhi,1514260
+14,Bachelor,Data Analyst,Mumbai,1319730
+4,Bachelor,Data Scientist,Mumbai,921830
+20,PhD,Manager,Mumbai,2199925
+19,PhD,ML Engineer,Pune,2206263
+19,Master,Data Analyst,Delhi,1675814
+20,PhD,Data Scientist,Pune,2159186
+7,Master,ML Engineer,Pune,1272262
+13,PhD,Data Analyst,Mumbai,1635936
+10,PhD,ML Engineer,Mumbai,1720006
+15,Bachelor,Data Analyst,Delhi,1162219
+13,Bachelor,ML Engineer,Bangalore,1602924
+1,PhD,Manager,Hyderabad,1003207
+3,Master,ML Engineer,Pune,1074510
+1,Master,Manager,Mumbai,856090
+3,PhD,Manager,Bangalore,1200280
+15,Bachelor,Data Analyst,Mumbai,1372910
+11,Bachelor,ML Engineer,Hyderabad,1339643
+13,PhD,Manager,Hyderabad,1768470
+20,PhD,Data Analyst,Hyderabad,2036223
+8,Bachelor,Data Scientist,Mumbai,1172104
+9,Master,ML Engineer,Delhi,1313777
+4,PhD,Business Analyst,Delhi,1008595
+20,Bachelor,Data Analyst,Hyderabad,1578197
+12,Master,Business Analyst,Mumbai,1440631
+11,Master,ML Engineer,Hyderabad,1588148
+2,Bachelor,Data Scientist,Bangalore,868885
+19,Bachelor,Data Analyst,Mumbai,1598079
+13,Master,Manager,Pune,1484287
+8,Bachelor,Manager,Delhi,925242
+13,Bachelor,ML Engineer,Hyderabad,1493783
+16,PhD,ML Engineer,Delhi,1938903
+12,PhD,Data Analyst,Delhi,1396794
+9,Bachelor,Data Scientist,Mumbai,1177938
+10,Bachelor,Data Analyst,Pune,997912
+13,Bachelor,Data Scientist,Pune,1349806
+7,PhD,Manager,Mumbai,1379447
+12,PhD,Data Analyst,Pune,1422456
+14,Bachelor,ML Engineer,Hyderabad,1546267
+18,Master,Business Analyst,Mumbai,1795096
+12,Bachelor,ML Engineer,Bangalore,1551018
+14,PhD,ML Engineer,Delhi,1847240
+3,Bachelor,Business Analyst,Hyderabad,682487
+16,Bachelor,Business Analyst,Mumbai,1557754
+10,Bachelor,ML Engineer,Bangalore,1360011
+16,PhD,Data Analyst,Hyderabad,1776840
+6,Master,ML Engineer,Bangalore,1340968
+3,Bachelor,ML Engineer,Bangalore,952740
+19,Bachelor,Data Analyst,Bangalore,1672306
+15,Master,Manager,Hyderabad,1658838
+18,PhD,Manager,Mumbai,2112210
+10,Bachelor,Business Analyst,Delhi,1011462
+14,PhD,ML Engineer,Mumbai,2017518
+1,Master,Manager,Delhi,700685
+14,Master,Data Analyst,Delhi,1338331
+9,Bachelor,Data Analyst,Hyderabad,967867
+16,Master,Business Analyst,Hyderabad,1682655
+1,Master,Manager,Bangalore,902143
+19,Master,Manager,Bangalore,1948109
+14,Bachelor,ML Engineer,Delhi,1456132
+20,Bachelor,Data Analyst,Bangalore,1742749
+14,Master,Manager,Hyderabad,1619928
+5,Master,ML Engineer,Mumbai,1250779
+13,Master,Manager,Delhi,1462691
+20,Master,Data Analyst,Mumbai,1812387
+17,PhD,Business Analyst,Mumbai,1953029
+19,Bachelor,ML Engineer,Delhi,1766380
+4,Master,ML Engineer,Pune,1056901
+19,PhD,Data Analyst,Mumbai,2013259
+12,PhD,ML Engineer,Bangalore,1957833
+16,Bachelor,Business Analyst,Hyderabad,1457425
+0,Master,ML Engineer,Bangalore,978074
+10,Master,Data Scientist,Bangalore,1468030
+4,Bachelor,ML Engineer,Delhi,856543
+17,PhD,Manager,Delhi,1906760
+10,PhD,Data Scientist,Hyderabad,1599377
+4,Bachelor,Data Scientist,Hyderabad,811697
+14,Bachelor,Business Analyst,Mumbai,1428652
+7,Master,Manager,Mumbai,1268617
+14,Bachelor,Manager,Bangalore,1480562
+15,Bachelor,ML Engineer,Hyderabad,1607749
+14,Master,Business Analyst,Hyderabad,1559135
+13,Bachelor,Data Scientist,Hyderabad,1348140
+8,Bachelor,Business Analyst,Mumbai,1052684
+3,PhD,Manager,Delhi,1017363
+2,Bachelor,ML Engineer,Pune,787286
+4,Master,Data Analyst,Bangalore,949130
+11,Bachelor,Business Analyst,Delhi,1061964
+16,Master,Data Scientist,Pune,1670696
+11,Bachelor,Data Analyst,Mumbai,1072987
+20,Master,Data Scientist,Bangalore,2055020
+9,Master,Data Scientist,Pune,1298799
+19,Bachelor,Data Analyst,Delhi,1423544
+6,Bachelor,Manager,Hyderabad,929176
+13,Bachelor,ML Engineer,Bangalore,1569472
+3,Bachelor,Data Scientist,Pune,763748
+19,Master,Data Analyst,Delhi,1655513
+19,PhD,Data Analyst,Hyderabad,1965372
+7,PhD,Data Scientist,Mumbai,1476261
+0,PhD,ML Engineer,Bangalore,1224798
+13,Bachelor,Data Analyst,Hyderabad,1177265
+2,PhD,Manager,Hyderabad,1086535
+17,Bachelor,Business Analyst,Pune,1425706
+20,Master,ML Engineer,Mumbai,2197952
+0,Master,Data Analyst,Mumbai,631604
+20,Bachelor,Manager,Mumbai,1767486
+1,Master,Manager,Mumbai,894252
+5,PhD,Business Analyst,Pune,1182802
+5,Bachelor,Data Analyst,Pune,604847
+9,Bachelor,Data Analyst,Bangalore,995492
+10,Master,Manager,Pune,1321176
+15,Master,Data Analyst,Bangalore,1587501
+11,Bachelor,ML Engineer,Mumbai,1376315
+11,Master,Business Analyst,Pune,1310678
+10,Bachelor,Business Analyst,Pune,1048148
+16,Master,Data Analyst,Pune,1470345
+13,PhD,Data Scientist,Hyderabad,1768504
+10,Bachelor,Data Analyst,Mumbai,1086628
+9,Master,Business Analyst,Hyderabad,1284065
+13,Bachelor,Business Analyst,Mumbai,1338606
+1,PhD,ML Engineer,Hyderabad,1167008
+8,PhD,Data Analyst,Delhi,1217973
+20,Master,ML Engineer,Hyderabad,2148290
+5,Bachelor,Data Scientist,Hyderabad,938878
+14,Bachelor,Data Scientist,Delhi,1320932
+20,Master,ML Engineer,Pune,2074349
+1,PhD,Data Scientist,Pune,1008623
+11,Master,Data Analyst,Hyderabad,1228047
+16,Master,Business Analyst,Mumbai,1745139
+8,Bachelor,Data Analyst,Delhi,826426
+5,Master,Manager,Pune,1023619
+3,Master,ML Engineer,Pune,1008124
+19,Master,Business Analyst,Bangalore,1906074
+4,Bachelor,Business Analyst,Bangalore,883502
+14,Bachelor,ML Engineer,Mumbai,1633000
+2,PhD,Manager,Mumbai,1109315
+5,PhD,Data Scientist,Mumbai,1366683
+7,Bachelor,Data Scientist,Bangalore,1101029
+15,Bachelor,ML Engineer,Hyderabad,1625009
+11,Master,Manager,Bangalore,1540209
+2,Bachelor,ML Engineer,Pune,813969
+15,PhD,Business Analyst,Pune,1775353
+2,Bachelor,ML Engineer,Delhi,728979
+14,PhD,Manager,Mumbai,1806821
+17,PhD,Manager,Bangalore,2036912
+13,PhD,Data Analyst,Delhi,1497908
+4,Master,Data Scientist,Bangalore,1132291
+7,Master,Manager,Mumbai,1180336
+8,Bachelor,Manager,Mumbai,1046406
+20,Master,Manager,Hyderabad,1912245
+16,PhD,Data Scientist,Hyderabad,1986106
+4,Bachelor,Manager,Hyderabad,784252
+18,Bachelor,Data Analyst,Delhi,1335958
+20,PhD,ML Engineer,Bangalore,2424991
+13,PhD,Data Analyst,Pune,1562203
+17,Master,ML Engineer,Pune,1852096
+12,Master,Business Analyst,Delhi,1360257
+1,Bachelor,Business Analyst,Pune,523471
+14,Bachelor,ML Engineer,Hyderabad,1508830
+10,PhD,ML Engineer,Mumbai,1752260
+4,Master,Manager,Hyderabad,953917
+10,Bachelor,Business Analyst,Delhi,985058
+14,Bachelor,Data Scientist,Delhi,1296632
+9,Master,Manager,Pune,1222541
+5,Master,Manager,Mumbai,1074881
+5,Master,Manager,Pune,1015373
+9,Master,Data Analyst,Delhi,1041543
+16,Master,Data Scientist,Bangalore,1886460
+11,Bachelor,Data Analyst,Mumbai,1124866
+19,PhD,Business Analyst,Mumbai,2110345
+0,Bachelor,Business Analyst,Bangalore,584664
+11,Master,ML Engineer,Delhi,1462505
+1,PhD,Manager,Bangalore,1107516
+17,Master,Data Analyst,Pune,1586093
+14,PhD,ML Engineer,Hyderabad,1979181
+19,Bachelor,Data Scientist,Delhi,1641629
+11,Master,Manager,Mumbai,1508954
+4,Bachelor,Manager,Hyderabad,792610
+16,Bachelor,Data Analyst,Delhi,1227961
+10,Master,Manager,Pune,1269521
+19,PhD,Data Scientist,Mumbai,2220356
+10,Bachelor,Business Analyst,Hyderabad,1146904
+9,PhD,ML Engineer,Hyderabad,1656809
+17,Master,Manager,Mumbai,1832245
+0,Master,ML Engineer,Delhi,804596
+18,Master,Data Analyst,Hyderabad,1692205
+8,PhD,Manager,Hyderabad,1409824
+1,PhD,Business Analyst,Bangalore,1078712
+20,PhD,Manager,Pune,2069369
+7,Bachelor,Manager,Delhi,845006
+0,Master,ML Engineer,Pune,819848
+13,PhD,Data Scientist,Pune,1745774
+19,Master,Data Analyst,Bangalore,1857984
+6,PhD,ML Engineer,Pune,1428875
+12,Master,Data Scientist,Pune,1489878
+10,PhD,ML Engineer,Mumbai,1779963
+15,Bachelor,Data Scientist,Mumbai,1573149
+9,Bachelor,ML Engineer,Mumbai,1332392
+6,PhD,Business Analyst,Mumbai,1322888
+11,PhD,ML Engineer,Mumbai,1775974
+18,PhD,Manager,Pune,1981712
+11,Bachelor,ML Engineer,Delhi,1247700
+2,Master,Business Analyst,Mumbai,917955
+15,Bachelor,Data Scientist,Hyderabad,1485537
+17,PhD,ML Engineer,Bangalore,2184316
+19,PhD,Manager,Bangalore,2171779
+1,PhD,Manager,Bangalore,1143616
+7,Bachelor,Data Analyst,Pune,763292
+15,Bachelor,Data Scientist,Delhi,1422135
+5,Master,Business Analyst,Pune,985267
+6,Master,ML Engineer,Mumbai,1344659
+1,Bachelor,Manager,Bangalore,730143
+1,Bachelor,Business Analyst,Bangalore,614763
+12,Master,Data Scientist,Mumbai,1524910
+0,Master,Manager,Hyderabad,714064
+10,Master,Business Analyst,Hyderabad,1318723
+15,Bachelor,Manager,Pune,1385761
+6,Bachelor,ML Engineer,Bangalore,1205829
+14,PhD,ML Engineer,Bangalore,1991846
+10,Master,Manager,Bangalore,1423002
+19,PhD,Business Analyst,Pune,2007538
+10,Bachelor,Business Analyst,Delhi,974219
+4,Master,ML Engineer,Bangalore,1190895
+8,Master,Data Scientist,Pune,1278796
+8,Master,ML Engineer,Hyderabad,1424749
+18,Bachelor,ML Engineer,Mumbai,1870802
+7,Bachelor,Data Analyst,Pune,760213
+5,Master,Manager,Mumbai,1140477
+3,PhD,ML Engineer,Mumbai,1360560
+7,Bachelor,Data Scientist,Pune,940078
+14,PhD,Manager,Mumbai,1844505
+17,Master,Manager,Bangalore,1919858
+7,PhD,Manager,Delhi,1288879
+14,PhD,ML Engineer,Delhi,1863946
+3,Bachelor,Manager,Hyderabad,706497
+18,PhD,Data Scientist,Bangalore,2173007
+16,Master,Data Analyst,Bangalore,1703967
+18,Master,Data Analyst,Hyderabad,1688390
+1,Master,Data Scientist,Hyderabad,864450
+14,PhD,Data Analyst,Hyderabad,1650604
+9,PhD,Data Analyst,Pune,1273352
+0,PhD,Data Scientist,Hyderabad,959572
+1,Master,ML Engineer,Delhi,880931
+1,Bachelor,Business Analyst,Delhi,447629
+13,Bachelor,Data Scientist,Pune,1329081
+12,Master,Business Analyst,Pune,1330518
+17,Bachelor,ML Engineer,Delhi,1593392
+17,Master,Manager,Bangalore,1915401
+7,Bachelor,Data Analyst,Mumbai,880686
+17,Master,Manager,Pune,1700102
+7,Master,ML Engineer,Bangalore,1406129
+6,PhD,Data Analyst,Delhi,1096533
+13,PhD,Data Analyst,Bangalore,1657011
+2,Bachelor,Manager,Delhi,578515
+19,PhD,Data Analyst,Bangalore,2087064
+1,Master,Business Analyst,Bangalore,880747
+6,Bachelor,Data Scientist,Hyderabad,947914
+7,PhD,Manager,Mumbai,1445690
+19,PhD,ML Engineer,Bangalore,2329552
+4,PhD,Manager,Bangalore,1294206
+9,Master,Data Analyst,Hyderabad,1167550
+5,PhD,Business Analyst,Hyderabad,1214962
+1,Master,Business Analyst,Hyderabad,751777
+13,Master,Data Scientist,Mumbai,1629343
+5,PhD,Business Analyst,Bangalore,1279536
+9,PhD,Data Scientist,Pune,1447552
+17,Master,Business Analyst,Hyderabad,1739467
+4,Master,Data Scientist,Mumbai,1066651
+10,PhD,Data Analyst,Pune,1348637
+2,PhD,Data Scientist,Delhi,1005187
+12,PhD,Manager,Hyderabad,1625183
+2,Bachelor,Manager,Hyderabad,648444
+15,Bachelor,ML Engineer,Mumbai,1602009
+6,Bachelor,Data Analyst,Pune,691797
+19,PhD,Data Scientist,Pune,2071369
+17,Master,ML Engineer,Pune,1881112
+17,PhD,ML Engineer,Mumbai,2154283
+11,PhD,Business Analyst,Pune,1472924
+15,Master,Data Scientist,Mumbai,1741015
+13,Bachelor,Manager,Bangalore,1477157
+4,Bachelor,ML Engineer,Hyderabad,966550
+18,PhD,Business Analyst,Mumbai,1999976
+6,Master,Data Scientist,Pune,1134683
+7,Master,Manager,Mumbai,1203728
+15,PhD,Business Analyst,Pune,1722050
+11,Bachelor,Data Scientist,Hyderabad,1274004
+5,PhD,Data Analyst,Hyderabad,1054433
+2,PhD,Data Analyst,Delhi,824053
+4,PhD,Data Scientist,Delhi,1182690
+4,Bachelor,Data Scientist,Hyderabad,849770
+11,Bachelor,Manager,Hyderabad,1223334
+15,Bachelor,Data Analyst,Hyderabad,1322305
+13,Bachelor,Data Analyst,Hyderabad,1224659
+8,PhD,ML Engineer,Delhi,1495826
+13,Bachelor,Data Analyst,Delhi,1098732
+4,Bachelor,Data Scientist,Hyderabad,859003
+8,Master,ML Engineer,Pune,1290357
+11,Master,Business Analyst,Hyderabad,1341877
+7,Master,Data Analyst,Delhi,882255
+12,Master,Business Analyst,Hyderabad,1432390
+1,PhD,Data Analyst,Bangalore,920837
+15,Master,ML Engineer,Hyderabad,1762499
+16,Bachelor,Data Scientist,Bangalore,1700739
+18,Master,ML Engineer,Delhi,1839744
+8,PhD,Manager,Delhi,1303508
+10,Bachelor,Data Scientist,Hyderabad,1168899
+12,Bachelor,ML Engineer,Bangalore,1543919
+7,PhD,Business Analyst,Hyderabad,1313480
+12,PhD,Data Scientist,Delhi,1635639
+11,Bachelor,Data Analyst,Pune,990427
+2,Master,Manager,Hyderabad,898067
+12,Master,Data Analyst,Mumbai,1379054
+15,Bachelor,ML Engineer,Hyderabad,1599207
+13,Bachelor,Manager,Pune,1241232
+19,Master,Data Scientist,Delhi,1800752
+8,Bachelor,Business Analyst,Bangalore,1126948
+12,Master,ML Engineer,Delhi,1481995
+0,Master,Business Analyst,Mumbai,799791
+8,Bachelor,Data Scientist,Delhi,954561
+13,Master,Manager,Hyderabad,1547166
+13,Bachelor,Data Analyst,Delhi,1076388
+17,Bachelor,Manager,Hyderabad,1562523
+12,Bachelor,ML Engineer,Pune,1370829
+2,PhD,Manager,Bangalore,1194967
+16,Bachelor,Business Analyst,Bangalore,1528198
+8,Master,ML Engineer,Pune,1299127
+2,Bachelor,Business Analyst,Mumbai,675194
+9,Master,Data Analyst,Mumbai,1172990
+7,PhD,Business Analyst,Hyderabad,1350828
+6,Master,Data Analyst,Bangalore,1049932
+0,Master,ML Engineer,Hyderabad,899792
+10,Master,ML Engineer,Pune,1485332
+19,Bachelor,ML Engineer,Mumbai,1919064
+6,Master,ML Engineer,Bangalore,1362198
+10,Master,Business Analyst,Hyderabad,1281775
+10,Master,ML Engineer,Pune,1447843
+3,PhD,Data Scientist,Hyderabad,1201516
+5,PhD,Manager,Delhi,1195317
+14,PhD,Data Scientist,Pune,1778185
+2,Master,Business Analyst,Bangalore,953012
+9,Bachelor,ML Engineer,Bangalore,1383747
+13,Master,Data Analyst,Pune,1358372
+15,PhD,Business Analyst,Hyderabad,1816402
+13,PhD,Data Analyst,Mumbai,1671964
+17,PhD,Data Analyst,Delhi,1702536
+11,Bachelor,Manager,Delhi,1133822
+20,PhD,Business Analyst,Mumbai,2156420
+3,Bachelor,Data Analyst,Mumbai,609098
+16,PhD,Manager,Hyderabad,1936089
+18,Bachelor,Business Analyst,Mumbai,1631266
+14,PhD,Manager,Hyderabad,1759758
+11,Bachelor,Business Analyst,Delhi,1048722
+13,Bachelor,Data Analyst,Bangalore,1275656
+9,Master,Business Analyst,Bangalore,1358303
+15,Master,Business Analyst,Delhi,1507431
+14,Master,Data Analyst,Mumbai,1445856
+3,Bachelor,ML Engineer,Delhi,818754
+5,PhD,Data Scientist,Hyderabad,1272865
+17,Bachelor,ML Engineer,Hyderabad,1725885
+14,Bachelor,Business Analyst,Bangalore,1414430
+20,PhD,Business Analyst,Pune,2003826
+19,Bachelor,Business Analyst,Hyderabad,1646302
+12,Bachelor,Data Scientist,Bangalore,1406483
+2,PhD,Data Analyst,Hyderabad,894505
+11,Master,Data Scientist,Pune,1374936
+8,PhD,Business Analyst,Hyderabad,1413769
+10,PhD,Business Analyst,Hyderabad,1501451
+18,Bachelor,ML Engineer,Mumbai,1840012
+19,Bachelor,ML Engineer,Hyderabad,1867354
+2,PhD,Data Scientist,Mumbai,1135448
+7,Master,Data Analyst,Bangalore,1118929
+4,PhD,Business Analyst,Pune,1118174
+4,PhD,Business Analyst,Pune,1064347
+15,PhD,Manager,Bangalore,1972733
+5,Master,ML Engineer,Bangalore,1274523
+10,Master,Manager,Delhi,1247059
+0,Master,Data Scientist,Bangalore,900324
+17,PhD,Business Analyst,Pune,1909744
+15,Master,Business Analyst,Pune,1521922
+2,PhD,Data Analyst,Bangalore,1008284
+1,Master,Data Scientist,Hyderabad,847836
+5,Master,Manager,Pune,1022053
+16,Bachelor,Manager,Delhi,1395112
+17,Master,Manager,Delhi,1719615
+14,PhD,Data Scientist,Pune,1753423
+20,Bachelor,ML Engineer,Delhi,1808947
+8,Master,Data Analyst,Pune,995386
+7,Bachelor,Manager,Mumbai,1063159
+19,PhD,Business Analyst,Bangalore,2170760
+4,Bachelor,Data Scientist,Delhi,764720
+11,PhD,ML Engineer,Hyderabad,1780617
+5,Master,ML Engineer,Mumbai,1275069
+8,PhD,Data Analyst,Bangalore,1428316
+13,Bachelor,ML Engineer,Bangalore,1621937
+4,Bachelor,Data Scientist,Mumbai,872447
+12,Master,Data Scientist,Hyderabad,1552890
+8,PhD,Business Analyst,Pune,1339243
+2,PhD,Data Analyst,Pune,887582
+8,PhD,ML Engineer,Pune,1543968
+10,PhD,Data Analyst,Delhi,1345804
+14,PhD,ML Engineer,Delhi,1860048
+12,Bachelor,Business Analyst,Bangalore,1334843
+8,Master,ML Engineer,Mumbai,1451737
+18,Bachelor,Manager,Pune,1575054
+1,Bachelor,Data Analyst,Pune,362134
+3,Bachelor,Business Analyst,Pune,580088
+13,Bachelor,Data Scientist,Mumbai,1400837
+8,Bachelor,ML Engineer,Mumbai,1190803
+11,PhD,Data Scientist,Delhi,1561949
+20,Master,Data Scientist,Pune,1985915
+2,PhD,Data Analyst,Delhi,797973
+15,Bachelor,Data Scientist,Hyderabad,1479647
+16,PhD,Business Analyst,Delhi,1711056
+10,Bachelor,Business Analyst,Bangalore,1212613
+2,Bachelor,Business Analyst,Delhi,565782
+3,Bachelor,ML Engineer,Mumbai,919223
+4,Master,Data Scientist,Bangalore,1098966
+16,PhD,Data Analyst,Hyderabad,1795199
+5,Master,ML Engineer,Bangalore,1332323
+4,Master,Manager,Pune,918474
+2,Bachelor,Data Scientist,Delhi,647276
+12,Master,Business Analyst,Mumbai,1438327
+7,Master,Data Analyst,Bangalore,1142534
+19,PhD,Manager,Mumbai,2180502
+0,PhD,ML Engineer,Bangalore,1217862
+19,PhD,Data Scientist,Pune,2078737
+20,Bachelor,Data Scientist,Pune,1750578
+3,Bachelor,Business Analyst,Hyderabad,639307
+16,Bachelor,ML Engineer,Mumbai,1677299
+12,PhD,Business Analyst,Mumbai,1691612
+5,Master,Data Analyst,Delhi,826986
+2,Bachelor,ML Engineer,Bangalore,875220
+1,Master,Manager,Mumbai,892388
+16,Master,Business Analyst,Pune,1570803
+20,PhD,Manager,Hyderabad,2120012
+8,Bachelor,ML Engineer,Delhi,1097017
+6,Bachelor,Manager,Mumbai,961213
+18,PhD,Data Analyst,Mumbai,1971576
+13,PhD,Data Scientist,Delhi,1662044
+2,Master,Data Analyst,Pune,700254
+19,Bachelor,ML Engineer,Bangalore,1905655
+0,PhD,Data Scientist,Delhi,871473
+15,Master,Manager,Hyderabad,1694472
+8,Bachelor,ML Engineer,Bangalore,1328274
+8,PhD,Data Analyst,Delhi,1173910
+13,Master,Manager,Delhi,1414465
+18,PhD,Data Analyst,Pune,1839663
+16,Master,Data Analyst,Pune,1534302
+5,Master,Data Scientist,Mumbai,1113487
+18,PhD,Data Analyst,Bangalore,2027095
+16,Bachelor,Data Analyst,Delhi,1242053
+1,Master,ML Engineer,Pune,879671
+5,Bachelor,Manager,Pune,779427
+10,Bachelor,Business Analyst,Mumbai,1135554
+2,PhD,ML Engineer,Delhi,1135803
+1,Bachelor,Data Scientist,Hyderabad,616019
+12,Bachelor,Business Analyst,Mumbai,1260723
+10,Bachelor,Manager,Pune,1051044
+11,Bachelor,ML Engineer,Hyderabad,1349834
+19,Bachelor,Business Analyst,Mumbai,1717554
+15,Bachelor,Manager,Bangalore,1519735
+0,Master,Data Analyst,Bangalore,720981
+11,PhD,Data Analyst,Mumbai,1460191
+12,PhD,ML Engineer,Delhi,1696895
+16,Bachelor,Business Analyst,Pune,1367850
+4,PhD,ML Engineer,Delhi,1195754
+7,PhD,Business Analyst,Mumbai,1380091
+2,PhD,Data Analyst,Hyderabad,887499
+20,Master,Data Analyst,Hyderabad,1824425
+1,Master,Data Scientist,Bangalore,948230
+8,Master,Business Analyst,Mumbai,1221688
+14,Master,Data Scientist,Delhi,1516569
+4,PhD,Data Analyst,Bangalore,1103848
+5,Master,Business Analyst,Mumbai,1053282
+3,PhD,ML Engineer,Bangalore,1389233
+9,Master,ML Engineer,Delhi,1301851
+5,PhD,ML Engineer,Hyderabad,1355286
+6,Master,Data Scientist,Delhi,1103212
+7,Master,Business Analyst,Hyderabad,1076416
+9,Master,Data Scientist,Delhi,1243004
+14,PhD,Manager,Bangalore,1852415
+14,Bachelor,Data Scientist,Delhi,1291567
+1,Bachelor,Data Scientist,Bangalore,762505
+11,PhD,Data Analyst,Hyderabad,1486823
+8,Bachelor,Data Analyst,Delhi,755919
+20,Master,Data Scientist,Delhi,1893456
+3,Bachelor,Business Analyst,Delhi,552018
+18,Master,Business Analyst,Pune,1683864
+12,PhD,Business Analyst,Bangalore,1716392
+6,Bachelor,ML Engineer,Mumbai,1118459
+4,Bachelor,Manager,Hyderabad,820868
+7,PhD,ML Engineer,Pune,1474000
+17,Master,Data Analyst,Delhi,1506670
+12,Bachelor,Business Analyst,Bangalore,1354233
+16,Bachelor,Manager,Delhi,1410134
+11,Master,Manager,Pune,1355093
+18,PhD,ML Engineer,Pune,2115446
+5,Bachelor,ML Engineer,Hyderabad,978707
+0,Master,Data Analyst,Pune,569393
+11,PhD,Data Scientist,Bangalore,1723124
+7,PhD,Data Scientist,Mumbai,1489951
+1,Bachelor,Manager,Pune,556504
+5,Bachelor,Data Scientist,Hyderabad,891681
+11,PhD,Data Analyst,Mumbai,1534403
+18,Bachelor,Manager,Bangalore,1744517
+17,Master,Data Scientist,Pune,1724975
+2,Bachelor,Data Scientist,Hyderabad,698679
+0,PhD,Business Analyst,Delhi,793481
+19,Bachelor,Data Scientist,Mumbai,1833970
+5,Master,Data Analyst,Delhi,769360
+18,PhD,Data Scientist,Delhi,1998982
+11,Bachelor,ML Engineer,Pune,1336810
+3,Master,ML Engineer,Mumbai,1097884
+5,PhD,Business Analyst,Pune,1185089
+10,Bachelor,Manager,Hyderabad,1146769
+7,PhD,Manager,Bangalore,1469595
+9,PhD,ML Engineer,Bangalore,1713292
+0,PhD,Manager,Pune,924381
+1,Bachelor,Manager,Mumbai,690134
+7,PhD,Manager,Delhi,1285035
+4,Master,Data Analyst,Bangalore,935457
+10,Bachelor,Data Analyst,Mumbai,1058540
+0,Master,Data Scientist,Bangalore,940855
+2,Master,ML Engineer,Delhi,964426
+0,Bachelor,Business Analyst,Pune,496021
+13,Bachelor,Business Analyst,Pune,1229638
+11,PhD,Business Analyst,Delhi,1472847
+18,PhD,Data Scientist,Bangalore,2189151
+2,Bachelor,ML Engineer,Delhi,711774
+8,Bachelor,Data Analyst,Mumbai,902296
+12,Bachelor,Data Analyst,Hyderabad,1082203
+10,PhD,Manager,Pune,1542340
+0,Master,Data Scientist,Hyderabad,806911
+5,Bachelor,Data Analyst,Mumbai,726941
+6,Master,Manager,Hyderabad,1094768
+9,Master,Data Scientist,Delhi,1196505
+12,PhD,Manager,Pune,1590131
+1,Master,Data Analyst,Pune,571485
+9,PhD,Manager,Pune,1416171
+3,Bachelor,Data Scientist,Bangalore,913648
+9,Bachelor,Business Analyst,Delhi,930416
+12,Master,Business Analyst,Mumbai,1431945
+20,PhD,Business Analyst,Bangalore,2198630
+12,Master,Data Scientist,Pune,1425848
+8,Master,Business Analyst,Mumbai,1209654
+8,PhD,Data Analyst,Bangalore,1428596
+3,Bachelor,ML Engineer,Hyderabad,884262
+18,Bachelor,Manager,Delhi,1530738
+16,Master,Manager,Pune,1685066
+7,Master,ML Engineer,Delhi,1221747
+1,PhD,Manager,Hyderabad,1034905
+19,Bachelor,Data Analyst,Pune,1462659
+5,Bachelor,Data Scientist,Bangalore,955593
+13,Bachelor,Business Analyst,Bangalore,1412211
+4,PhD,ML Engineer,Mumbai,1435302
+2,Bachelor,Business Analyst,Hyderabad,622082
+17,Master,ML Engineer,Hyderabad,1930051
+0,PhD,Manager,Hyderabad,968493
+13,Bachelor,Business Analyst,Bangalore,1349424
+18,PhD,Manager,Delhi,1893845
+18,Bachelor,ML Engineer,Hyderabad,1775071
+13,Master,Business Analyst,Pune,1454976
+19,Master,Data Analyst,Bangalore,1826099
+12,Bachelor,Manager,Hyderabad,1309235
+12,Bachelor,Business Analyst,Mumbai,1310507
+7,Bachelor,Business Analyst,Mumbai,968816
+0,Master,ML Engineer,Mumbai,936745
+15,PhD,Data Analyst,Bangalore,1767614
+9,PhD,Business Analyst,Mumbai,1475313
+13,PhD,Data Analyst,Bangalore,1687896
+6,Master,Business Analyst,Hyderabad,1059009
+1,PhD,Data Scientist,Delhi,950779
+16,Master,Data Scientist,Hyderabad,1784537
+0,Bachelor,Data Scientist,Bangalore,657553
+7,Bachelor,Business Analyst,Delhi,817235
+6,Master,ML Engineer,Pune,1226207
+12,PhD,Data Analyst,Delhi,1401711
+11,Master,Manager,Pune,1333276
+15,PhD,Manager,Mumbai,1895121
+5,Master,Data Analyst,Mumbai,903597
+12,Bachelor,Data Scientist,Hyderabad,1298091
+7,PhD,Data Scientist,Bangalore,1505269
+20,Master,Manager,Delhi,1889417
+0,Master,Data Scientist,Bangalore,928792
+0,Bachelor,ML Engineer,Hyderabad,690037
+20,Master,Business Analyst,Pune,1845706
+14,Master,Data Scientist,Pune,1579602
+16,PhD,Business Analyst,Hyderabad,1823410
+0,PhD,ML Engineer,Hyderabad,1134848
+19,PhD,ML Engineer,Mumbai,2329707
+3,Master,Data Analyst,Mumbai,816239
+20,Master,ML Engineer,Mumbai,2185998
+20,Master,Data Scientist,Bangalore,2117802
+7,Bachelor,Manager,Pune,956577
+10,PhD,Data Scientist,Delhi,1535904
+15,Master,ML Engineer,Pune,1753031
+12,PhD,Data Analyst,Hyderabad,1562808
+18,Bachelor,ML Engineer,Bangalore,1919957
+17,PhD,Business Analyst,Mumbai,1986494
+9,Bachelor,Manager,Bangalore,1178506
+3,Master,Data Scientist,Mumbai,1075051
+17,Bachelor,ML Engineer,Delhi,1599131
+11,Bachelor,ML Engineer,Pune,1303426
+11,Master,Manager,Mumbai,1470786
+3,Master,Data Analyst,Hyderabad,806062
+19,Bachelor,Business Analyst,Bangalore,1755598
+3,PhD,Business Analyst,Hyderabad,1069106
+13,Bachelor,Data Scientist,Bangalore,1456253
+10,Master,Manager,Pune,1268772
+10,PhD,Data Scientist,Delhi,1513908
+10,PhD,Data Scientist,Mumbai,1683165
+1,Bachelor,Business Analyst,Mumbai,587444
+5,PhD,Data Scientist,Pune,1211539
+4,PhD,Business Analyst,Pune,1092873
+13,Master,Business Analyst,Delhi,1334944
+17,Bachelor,ML Engineer,Delhi,1612233
+16,Bachelor,Data Analyst,Delhi,1292141
+7,Bachelor,ML Engineer,Mumbai,1136899
+3,Master,Manager,Hyderabad,920123
+5,Bachelor,Data Analyst,Mumbai,738119
+14,PhD,Manager,Hyderabad,1808697
+10,Master,Data Scientist,Mumbai,1464248
+11,Bachelor,Data Scientist,Pune,1162506
+7,Bachelor,Data Scientist,Bangalore,1166216
+0,PhD,Manager,Bangalore,1016143
+11,PhD,Data Analyst,Pune,1443928
+8,PhD,Manager,Delhi,1357846
+1,PhD,Data Analyst,Delhi,716322
+3,Master,Business Analyst,Pune,796199
+17,Master,Business Analyst,Bangalore,1796934
+20,Bachelor,ML Engineer,Pune,1886725
+3,PhD,Manager,Mumbai,1211631
+19,PhD,Data Scientist,Pune,2053751
+16,PhD,Manager,Delhi,1797054
+3,Bachelor,Business Analyst,Bangalore,809823
+6,Master,Manager,Bangalore,1206913
+13,Master,Data Scientist,Delhi,1501845
+15,Bachelor,Business Analyst,Mumbai,1430737
+0,Bachelor,Data Analyst,Delhi,325255
+15,Bachelor,Data Analyst,Hyderabad,1259836
+3,Master,Data Scientist,Pune,918800
+8,Master,Data Analyst,Delhi,952898
+1,Master,ML Engineer,Mumbai,1015836
+3,Bachelor,Data Analyst,Delhi,448139
+20,Bachelor,ML Engineer,Mumbai,1957372
+19,Master,Data Analyst,Mumbai,1784921
+5,Bachelor,Business Analyst,Pune,759839
+8,Master,Business Analyst,Pune,1165045
+5,Bachelor,Data Scientist,Delhi,770892
+3,Master,Manager,Pune,904572
+14,Bachelor,Manager,Pune,1337002
+19,Bachelor,Data Scientist,Pune,1703979
+3,Master,Business Analyst,Delhi,738301
+8,PhD,ML Engineer,Delhi,1522349
+16,PhD,Manager,Hyderabad,1889358
+10,PhD,Manager,Hyderabad,1512483
+13,PhD,Data Scientist,Pune,1725318
+20,Master,Data Scientist,Hyderabad,2030335
+1,Bachelor,Data Scientist,Hyderabad,671510
+15,Bachelor,Data Analyst,Pune,1242026
+7,Master,ML Engineer,Delhi,1236444
+7,PhD,Business Analyst,Pune,1250801
+2,Master,Business Analyst,Hyderabad,828733
+2,Master,Business Analyst,Mumbai,835559
+15,PhD,Data Analyst,Delhi,1602879
+13,Bachelor,Manager,Hyderabad,1280022
+2,PhD,Manager,Mumbai,1136628
+17,Bachelor,Business Analyst,Mumbai,1567624
+1,Bachelor,Business Analyst,Mumbai,633420
+19,PhD,Business Analyst,Mumbai,2133836
+14,Bachelor,Data Analyst,Bangalore,1290287
+10,Master,ML Engineer,Hyderabad,1518417
+11,PhD,Data Analyst,Delhi,1331516
+15,Bachelor,Business Analyst,Delhi,1283330
+19,Bachelor,Data Scientist,Delhi,1641497
+6,Master,Data Scientist,Mumbai,1174125
+13,Bachelor,Manager,Delhi,1239048
+14,PhD,Manager,Hyderabad,1757647
+15,Bachelor,Manager,Delhi,1372512
+13,PhD,Business Analyst,Hyderabad,1653226
+18,Bachelor,Data Scientist,Delhi,1580778
+19,PhD,ML Engineer,Hyderabad,2240418
+13,PhD,Data Scientist,Mumbai,1832149
+10,Master,Business Analyst,Bangalore,1368111
+13,PhD,Manager,Mumbai,1821946
+17,Master,Manager,Bangalore,1846330
+6,PhD,ML Engineer,Mumbai,1548129
+4,PhD,Data Scientist,Hyderabad,1261105
+20,Master,Data Analyst,Mumbai,1873699
+15,PhD,Manager,Pune,1838374
+17,Master,Business Analyst,Delhi,1638515
+3,Bachelor,Business Analyst,Bangalore,736955
+1,Bachelor,ML Engineer,Bangalore,847567
+8,Bachelor,Data Analyst,Mumbai,906738
+17,Bachelor,ML Engineer,Pune,1633432
+19,PhD,Manager,Bangalore,2237309
+20,PhD,Business Analyst,Bangalore,2216967
+9,PhD,Data Analyst,Pune,1290797
+13,PhD,ML Engineer,Hyderabad,1837051
+0,PhD,ML Engineer,Bangalore,1231338
+14,Bachelor,ML Engineer,Hyderabad,1561645
+19,Bachelor,Data Scientist,Mumbai,1798827
+5,PhD,Data Analyst,Bangalore,1172779
+16,Bachelor,Business Analyst,Delhi,1366165
+8,PhD,ML Engineer,Bangalore,1651093
+18,Master,Data Analyst,Mumbai,1741122
+4,Bachelor,Data Scientist,Mumbai,918234
+1,PhD,Manager,Mumbai,1074297
+18,PhD,ML Engineer,Delhi,2122757
+10,PhD,Data Scientist,Bangalore,1718236
+2,PhD,Data Scientist,Pune,1091182
+17,Master,Data Analyst,Mumbai,1648992
+6,PhD,ML Engineer,Mumbai,1507290
+9,Bachelor,Manager,Hyderabad,1102240
+17,PhD,Data Analyst,Delhi,1757679
+11,Master,Data Scientist,Hyderabad,1491412
+7,Bachelor,ML Engineer,Pune,1034860
+12,Master,Manager,Mumbai,1473238
+16,Master,Manager,Hyderabad,1718400
+15,Bachelor,ML Engineer,Bangalore,1691984
+16,Bachelor,Data Analyst,Bangalore,1480513
+17,Bachelor,Data Analyst,Bangalore,1557862
+20,Bachelor,Business Analyst,Delhi,1576945
+17,PhD,Business Analyst,Delhi,1867896
+4,Bachelor,Business Analyst,Mumbai,744965
+2,Bachelor,Data Analyst,Bangalore,603018
+17,Bachelor,Manager,Bangalore,1653901
+13,Master,Business Analyst,Pune,1436757
+10,Bachelor,Business Analyst,Delhi,1020101
+0,PhD,Manager,Delhi,899085
+18,Bachelor,Data Analyst,Mumbai,1545907
+3,Master,ML Engineer,Hyderabad,1041338
+9,Master,Business Analyst,Pune,1226602
+0,Master,Data Scientist,Hyderabad,778818
+4,PhD,Business Analyst,Hyderabad,1128663
+20,Bachelor,ML Engineer,Mumbai,1901461
+17,PhD,Data Scientist,Delhi,1875475
+0,PhD,Manager,Pune,920405
+17,Bachelor,ML Engineer,Bangalore,1868080
+11,Bachelor,Business Analyst,Hyderabad,1128671
+5,Bachelor,Data Scientist,Hyderabad,883127
+6,Bachelor,Data Scientist,Hyderabad,917128
+17,Master,Manager,Delhi,1658096
+2,Master,Data Analyst,Bangalore,865104
+18,Master,ML Engineer,Mumbai,1996805
+20,Bachelor,Data Analyst,Mumbai,1681201
+2,Bachelor,ML Engineer,Pune,779067
+10,PhD,ML Engineer,Hyderabad,1669974
+18,PhD,ML Engineer,Mumbai,2236139
+5,Bachelor,ML Engineer,Bangalore,1079035
+20,Master,ML Engineer,Mumbai,2117603
+10,Master,Business Analyst,Pune,1247020
+9,Master,Manager,Delhi,1163038
+20,PhD,Data Analyst,Mumbai,2018350
+17,Bachelor,ML Engineer,Delhi,1665345
+2,Bachelor,Manager,Delhi,596269
+18,Master,Manager,Bangalore,1884804
+17,Master,Manager,Hyderabad,1781879
+20,Bachelor,ML Engineer,Pune,1829269
+18,PhD,ML Engineer,Bangalore,2290909
+16,PhD,Data Analyst,Pune,1707692
+16,Bachelor,Data Scientist,Hyderabad,1599674
+5,PhD,Data Scientist,Pune,1220869
+5,PhD,Manager,Bangalore,1396458
+15,Master,Data Analyst,Bangalore,1649807
+15,Bachelor,Data Analyst,Mumbai,1348422
+7,Bachelor,Data Scientist,Hyderabad,1017349
+12,Master,Business Analyst,Delhi,1275230
+20,Master,Data Analyst,Hyderabad,1833042
+8,PhD,ML Engineer,Hyderabad,1601349
+18,Bachelor,Business Analyst,Pune,1527880
+18,PhD,Data Analyst,Hyderabad,1862975
+12,Bachelor,Manager,Pune,1216255
+11,Master,Business Analyst,Hyderabad,1310864
+16,Bachelor,Business Analyst,Bangalore,1540145
+2,PhD,ML Engineer,Bangalore,1289692
+5,Bachelor,ML Engineer,Hyderabad,1044018
+3,PhD,Data Scientist,Pune,1123283
+3,Master,Business Analyst,Pune,807617
+18,Bachelor,Business Analyst,Delhi,1461938
+1,Bachelor,Manager,Hyderabad,581119
+4,PhD,Manager,Delhi,1115008
+4,Bachelor,Data Scientist,Mumbai,863597
+16,Master,Manager,Hyderabad,1743574
+0,PhD,ML Engineer,Delhi,978389
+14,PhD,Business Analyst,Pune,1662356
+7,Master,Manager,Bangalore,1296368
+5,PhD,Manager,Mumbai,1271983
+10,Master,Manager,Hyderabad,1309023
+7,Master,Business Analyst,Bangalore,1184230
+0,Bachelor,Manager,Hyderabad,589701
+13,Bachelor,Manager,Delhi,1203255
+15,PhD,Manager,Delhi,1769655
+16,Bachelor,Data Analyst,Pune,1346427
+4,PhD,Manager,Delhi,1128940
+20,Master,Manager,Pune,1898546
+1,PhD,Manager,Pune,940079
+15,Master,ML Engineer,Hyderabad,1847175
+18,Bachelor,Business Analyst,Bangalore,1663360
+15,Bachelor,Data Analyst,Mumbai,1378419
+17,Master,ML Engineer,Bangalore,1970716
+0,PhD,Manager,Delhi,868126
+0,Master,Data Scientist,Mumbai,853588
+11,Bachelor,Data Scientist,Pune,1245403
+18,Master,ML Engineer,Hyderabad,1985517
+18,Master,Manager,Mumbai,1919208
+12,Bachelor,Business Analyst,Hyderabad,1243080
+15,Bachelor,ML Engineer,Hyderabad,1622733
+15,Master,ML Engineer,Hyderabad,1795135
+12,PhD,Data Scientist,Delhi,1668017
+7,Master,Data Scientist,Delhi,1098109
+16,Master,ML Engineer,Hyderabad,1890481
+1,Bachelor,Business Analyst,Delhi,421939
+4,Master,Manager,Pune,901552
+2,Master,Data Scientist,Mumbai,930490
+19,Bachelor,Business Analyst,Pune,1620473
+20,PhD,ML Engineer,Hyderabad,2257531
+5,PhD,Business Analyst,Pune,1101403
+6,PhD,Manager,Mumbai,1335525
+1,PhD,Manager,Hyderabad,1051547
+7,PhD,Data Scientist,Delhi,1317151
+7,PhD,Data Analyst,Bangalore,1281382
+8,Master,ML Engineer,Pune,1333143
+18,Bachelor,Manager,Delhi,1576590
+2,Bachelor,Manager,Mumbai,765176
+17,PhD,ML Engineer,Mumbai,2156242
+7,PhD,Data Scientist,Pune,1372947
+18,Bachelor,ML Engineer,Bangalore,1883363
+16,Bachelor,Manager,Delhi,1425951
+9,Master,Data Analyst,Hyderabad,1123776
+17,PhD,ML Engineer,Pune,2069424
+18,Master,Data Scientist,Mumbai,1940142
+14,PhD,Data Analyst,Pune,1555239
+8,Bachelor,Business Analyst,Bangalore,1118724
+7,Master,Business Analyst,Mumbai,1187699
+17,Bachelor,ML Engineer,Bangalore,1807655
+2,Master,ML Engineer,Delhi,942686
+5,Master,ML Engineer,Mumbai,1228647
+18,Master,Data Scientist,Bangalore,1995404
+6,Bachelor,Data Scientist,Mumbai,987102
+7,Bachelor,Data Scientist,Hyderabad,1016665
+4,Bachelor,Data Analyst,Delhi,578580
+15,PhD,Data Analyst,Hyderabad,1655539
+15,Master,Manager,Mumbai,1714532
+18,Master,Business Analyst,Bangalore,1896995
+8,Master,Data Scientist,Hyderabad,1246809
+1,PhD,Business Analyst,Pune,930879
+1,PhD,ML Engineer,Pune,1149959
+5,Master,Data Analyst,Hyderabad,910302
+10,PhD,Data Analyst,Delhi,1338356
+6,Master,Manager,Delhi,1002655
+11,PhD,ML Engineer,Bangalore,1881901
+8,Bachelor,ML Engineer,Pune,1160358
+10,Master,Data Scientist,Pune,1355567
+6,Master,ML Engineer,Mumbai,1312506
+8,Master,Data Scientist,Hyderabad,1247188
+18,PhD,Data Scientist,Delhi,2024478
+8,Bachelor,Manager,Pune,979923
+6,Bachelor,Data Scientist,Pune,861276
+5,Master,Business Analyst,Bangalore,1132660
+16,PhD,ML Engineer,Pune,1999326
+8,PhD,Manager,Delhi,1332219
+3,PhD,Data Scientist,Delhi,1058241
+8,Master,Data Analyst,Pune,1077595
+10,Master,ML Engineer,Mumbai,1573446
+17,Master,ML Engineer,Delhi,1823970
+3,Master,Manager,Bangalore,1055609
+18,PhD,Manager,Bangalore,2117304
+11,Master,Manager,Pune,1406537
+14,Bachelor,Business Analyst,Hyderabad,1327555
+14,PhD,Data Scientist,Bangalore,1973962
+10,Master,Manager,Hyderabad,1353054
+2,Bachelor,Data Scientist,Mumbai,749912
+10,Master,ML Engineer,Mumbai,1579349
+20,Master,ML Engineer,Pune,2047600
+18,PhD,Business Analyst,Pune,1901930
+5,Bachelor,Data Scientist,Bangalore,1036772
+8,PhD,Data Analyst,Bangalore,1351877
+12,Bachelor,Data Analyst,Delhi,1032021
+17,Bachelor,Data Analyst,Pune,1388679
+2,Bachelor,ML Engineer,Hyderabad,790352
+2,PhD,Business Analyst,Mumbai,1050062
+7,PhD,ML Engineer,Pune,1502114
+4,Bachelor,Manager,Bangalore,843744
+1,PhD,ML Engineer,Mumbai,1222410
+14,PhD,ML Engineer,Hyderabad,1948306
+4,PhD,Manager,Bangalore,1317441
+19,Master,Manager,Pune,1858610
+20,PhD,Manager,Mumbai,2195504
+15,PhD,Data Scientist,Delhi,1807915
+9,Master,Business Analyst,Mumbai,1260410
+9,Bachelor,Data Analyst,Hyderabad,989391
+4,Master,ML Engineer,Pune,1110136
+0,PhD,Business Analyst,Pune,839270
+0,Master,ML Engineer,Hyderabad,880305
+0,PhD,ML Engineer,Bangalore,1203967
+17,Master,Business Analyst,Bangalore,1791400
+20,Master,Business Analyst,Bangalore,1984469
+2,Master,Data Scientist,Hyderabad,950375
+8,Master,Manager,Mumbai,1284120
+6,Bachelor,Data Scientist,Bangalore,1047957
+3,PhD,Business Analyst,Hyderabad,1089345
+8,PhD,Manager,Pune,1354613
+10,Bachelor,Data Scientist,Delhi,1120119
+0,Bachelor,Data Analyst,Mumbai,435283
+4,PhD,Business Analyst,Delhi,1020514
+2,Bachelor,Data Analyst,Pune,448467
+10,Master,ML Engineer,Pune,1448679
+14,PhD,Data Analyst,Mumbai,1650515
+4,Bachelor,ML Engineer,Pune,849356
+17,Master,Data Scientist,Bangalore,1902778
+12,Bachelor,Data Analyst,Bangalore,1220436
+14,Bachelor,Data Analyst,Bangalore,1350402
+3,PhD,Data Scientist,Pune,1131003
+9,Master,Data Scientist,Delhi,1287612
+17,PhD,Data Analyst,Mumbai,1883075
+20,Master,Data Scientist,Mumbai,2006827
+6,Bachelor,Data Scientist,Pune,902534
